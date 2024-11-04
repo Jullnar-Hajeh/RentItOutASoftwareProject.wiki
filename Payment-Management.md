@@ -1,12 +1,12 @@
 The Payment Management feature in RentItOut handles all aspects of financial transactions related to the rental process. This includes _tracking pending payments_, _executing payments_, and _managing revenue_ for both users and the platform.
 
-### Rental Pricing:
+### Rental Pricing
 The total cost of renting an item includes the item’s **base price**, **delivery fees** if selected, and a **loyalty discount** if the renter has a loyalty card. 
 * The item’s base price is determined by its rate per unit time, such as per day, per week, etc. The price is set by the item owner. 
 * Delivery fees are added when the renter opts for delivery. They are calculated based on the distance between the renter and the item owner using an external API.
 * For loyalty card holders, a percentage is discounted from the base price as a reward for renting multiple items from the same user.
 
-### Platform and User Income:
+### Platform and User Income
 For every rental transaction, **95%** of the revenue goes directly to the **item owner**, while the remaining **5%** is allocated to the **platform** as a service fee. This structure ensures that owners receive most of the earnings, with a small portion supporting platform operations.
 
 ## API Endpoints
