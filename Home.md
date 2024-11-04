@@ -1,0 +1,2 @@
+# Welcome to the RentItOut wiki!
+## RentItOut is a platform that promotes sustainable living by encouraging people to share and borrow items they don't frequently use. It connects individuals, groups, and organizations within communities, allowing them to rent out or rent items like tools, electronics, sports equipment, and party supplies. By reducing the need to buy new items, RentItOut helps save money, minimize waste, and foster a more environmentally conscious lifestyle.
