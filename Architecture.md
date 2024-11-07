@@ -1,4 +1,4 @@
-## RentItOut is structured into distinct modules or directories, such as Controllers, Middleware, Services, and Routes. This modular approach makes the codebase more organized, easier to understand, and maintainable, The architecture of the project follows a clear separation of concerns and adheres to the MVC (Model-View-Controller) pattern, designed specifically for backend functionality. Here's an overview:
+## RentItOut is structured into distinct modules or directories, such as Controllers, Middleware, Services, and Routes. This modular approach makes the codebase more organized, easier to understand, and maintainable, The architecture of the project follows a clear separation of concerns and adheres to the Layered architecture , designed specifically for backend functionality. Here's an overview:
 
 ## Controllers: 
 #### act as intermediaries between the database and client requests. They handle incoming requests, process the data, and send appropriate responses. For example, the itemController manages requests related to items, while the favoritesController handles user favorites.
